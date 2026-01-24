@@ -29,11 +29,11 @@ const About = () => {
               I'm a passionate Engineer with hands-on experience in:
             </p>
             <ul className="list-disc list-inside text-foreground/80 mb-6 space-y-1 marker:text-neon-purple">
-              <li><span className="font-semibold text-white">AI & MLOps</span> (Forecasting, Drift Detection, Anomaly Detection)</li>
-              <li><span className="font-semibold text-white">Full-Stack Development</span> (Angular, React, Spring Boot)</li>
-              <li><span className="font-semibold text-white">Cloud Platforms</span> (GCP, AWS, Firebase)</li>
-              <li>Apache Airflow, FastAPI, Docker, GitHub CI/CD</li>
-              <li><span className="font-semibold text-white">Data Engineering</span> (BigQuery, Firestore, Python, SQL)</li>
+              <li><span className="font-semibold text-foreground text-gradient">AI & MLOps</span> (Forecasting, Drift Detection, Anomaly Detection)</li>
+              <li><span className="font-semibold text-foreground">Full-Stack Development</span> (Angular, React, Spring Boot)</li>
+              <li><span className="font-semibold text-foreground">Cloud Platforms</span> (GCP, AWS, Firebase)</li>
+              <li><span className="font-semibold text-foreground">DevOps</span> (Apache Airflow, FastAPI, Docker, GitHub CI/CD)</li>
+              <li><span className="font-semibold text-foreground">Data Engineering</span> (BigQuery, Firestore, Python, SQL)</li>
             </ul>
 
             <p className="text-lg text-foreground/80 mb-6 leading-relaxed">

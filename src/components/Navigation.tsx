@@ -92,7 +92,7 @@ const Navigation = () => {
               onClick={() => scrollToSection("blog")}
               className="text-foreground/70 hover:text-neon-purple transition-colors"
             >
-              Blog
+              Blogs
             </button>
             <button 
               onClick={() => scrollToSection("publications")}

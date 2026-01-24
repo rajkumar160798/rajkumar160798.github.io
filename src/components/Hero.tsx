@@ -20,7 +20,7 @@ const Hero = () => {
           >
             <span className="inline-flex items-center gap-2 text-lg md:text-xl text-muted-foreground">
               <Sparkles className="w-5 h-5 text-primary animate-pulse" />
-              AI|ML Engineer • Data Engineer • Software Engineer
+              Software Engineer • AI|ML Researcher • ML Engineer
             </span>
           </motion.div>
 

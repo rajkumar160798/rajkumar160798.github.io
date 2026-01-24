@@ -3,9 +3,10 @@ import React from "react";
 
 const About = () => {
   const skills = [
-    "Angular", "React", "TypeScript", "JavaScript", "Spring Boot", "Java", "Python", "GCP", "BigQuery",
-    "Airflow", "Firestore", "Docker", "Kubernetes", "REST APIs", "Microservices", "Firebase", "Tailwind CSS",
-    "Data Engineering", "AI/ML", "FastAPI", "Node.js", "Next.js", "UI/UX Design", "Power BI"
+    "Python", "GCP", "BigQuery", "Airflow", "Spark", "SQL",
+    "Angular", "React", "Spring Boot", "AWS", "Firebase",
+    "FastAPI", "Docker", "GitHub CI/CD", "Firestore", 
+    "Alibi", "AutoML", "TypeScript", "Microservices"
   ];
 
   return (
@@ -20,29 +21,54 @@ const About = () => {
 
         <div className="grid lg:grid-cols-2 gap-12">
           <div>
-            <p className="text-lg text-foreground/80 mb-6 leading-relaxed justify-center">
-              Hello! I'm Raj, a versatile Software Engineer and creative problem-solver with a strong experience in building scalable, user-centric digital products.
+            <p className="text-lg text-foreground/80 mb-6 leading-relaxed italic border-l-4 border-neon-purple pl-4">
+              "Building innovative solutions, one line of code at a time. That’s not just my banner, it's how I operate every day."
             </p>
-            <p className="text-lg text-foreground/80 mb-6 leading-relaxed">
-             I also have a knack for data engineering and AI/ML, which I leverage to create intelligent applications that drive business value.
+
+            <p className="text-lg text-foreground/80 mb-4 leading-relaxed">
+              I'm a passionate Engineer with hands-on experience in:
             </p>
+            <ul className="list-disc list-inside text-foreground/80 mb-6 space-y-1 marker:text-neon-purple">
+              <li><span className="font-semibold text-white">AI & MLOps</span> (Forecasting, Drift Detection, Anomaly Detection)</li>
+              <li><span className="font-semibold text-white">Full-Stack Development</span> (Angular, React, Spring Boot)</li>
+              <li><span className="font-semibold text-white">Cloud Platforms</span> (GCP, AWS, Firebase)</li>
+              <li>Apache Airflow, FastAPI, Docker, GitHub CI/CD</li>
+              <li><span className="font-semibold text-white">Data Engineering</span> (BigQuery, Firestore, Python, SQL)</li>
+            </ul>
+
             <p className="text-lg text-foreground/80 mb-6 leading-relaxed">
-              With a passion for technology, I thrive on challenges that require innovative solutions and continuous learning.
-            </p>           
-            <p className="text-lg text-foreground/80 mb-6 leading-relaxed">
-              My expertise spans across frontend frameworks like Angular and React, backend systems using Spring Boot and Python, and cloud platforms like Google Cloud Platform and Firebase.
+              Currently publishing technical blogs & research articles focused on Predictive Maintenance, AI Forecast Monitoring, Healthcare Risk Prediction, Drift Detection with Alibi & Airflow, and ML Pipeline Automation. Published on <a href="https://medium.com/@myakalarajkumar1998" target="_blank" rel="noopener noreferrer" className="text-neon-purple hover:underline">Medium</a>, and actively contributing to GitHub Projects and actively publishing research articles <a href="https://scholar.google.com/citations?user=Kqka0U0AAAAJ" target="_blank" rel="noopener noreferrer" className="text-neon-purple hover:underline">Google Scholar</a>.
             </p>
+
             <p className="text-lg text-foreground/80 mb-6 leading-relaxed">
-              I love blending technology and innovation to create impactful solutions—like <a href="https://predictasense.web.app/" target="_blank" rel="noopener noreferrer">ProvansIQ</a>, an AI-powered predictive maintenance platform, and <a href="https://sushrutadx.streamlit.app/" target="_blank" rel="noopener noreferrer">SushrutaDX</a>, a healthcare analytics tool.
+              Creator of <strong>ProvansIQ</strong>, an end-to-end Predictive Maintenance Platform with Smart Alerts, AutoML, and Root Cause Engine.
             </p>
-            <p className="text-lg text-foreground/80 leading-relaxed">
-              Outside of coding, I enjoy writing technical blogs, contributing to open-source, and exploring ways to turn ideas into intelligent, real-world applications.
+
+            <div className="mb-8">
+              <h3 className="text-xl font-bold mb-3 text-gradient">My Mission</h3>
+              <p className="text-lg text-foreground/80 leading-relaxed">
+                To elevate my technical portfolio toward AI/ML through impactful contributions, thought leadership, and original innovations in AI-powered automation.
+              </p>
+            </div>
+
+            <p className="text-lg text-foreground/80 mb-8 leading-relaxed">
+              My passion lies in applying machine learning to solve real-world problems in predictive maintenance, anomaly detection, and operational optimization, helping businesses reduce downtime, increase efficiency, and make intelligent data-driven decisions.
+            </p>
+
+            <div className="glass-card p-5 rounded-xl border border-white/10 mb-8">
+              <p className="mb-2"><strong className="text-neon-purple">Niche:</strong> AI for Predictive Maintenance & Smart Automation</p>
+              <p className="mb-2"><strong className="text-neon-purple">Tools:</strong> Python, GCP, BigQuery, Airflow, Spark, SQL</p>
+              <p><strong className="text-neon-purple">Current Focus:</strong> Developing public projects, publishing insights, and contributing to the data/ML community</p>
+            </div>
+
+            <p className="text-lg text-foreground/80">
+              Feel free to connect, collaborate, or explore my work via  <a href="https://scholar.google.com/citations?user=Kqka0U0AAAAJ" target="_blank" rel="noopener noreferrer" className="text-neon-purple hover:underline">Google Scholar</a>.
             </p>
           </div>
 
-          <div className="flex flex-col justify-center">
+          <div className="flex flex-col">
             <h3 className="text-xl font-bold mb-6 text-gradient">Skills & Technologies</h3>
-            <div className="flex flex-wrap gap-3">
+            <div className="flex flex-wrap gap-3 mb-10">
               {skills.map((skill, index) => (
                 <span 
                   key={index}
@@ -53,7 +79,7 @@ const About = () => {
               ))}
             </div>
             
-            <div className="mt-12">
+            <div className="mt-2">
               <h3 className="text-xl font-bold mb-6 text-gradient">Experience</h3>
               <div className="space-y-6">
                 <div className="glass-card p-6">

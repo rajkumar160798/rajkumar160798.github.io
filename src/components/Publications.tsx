@@ -70,7 +70,7 @@ const Publications = () => {
       title: "AutoDrift: A Forecast-Aware Concept Drift Detection and Retraining Pipeline in MLOps with CMAPSS",
       conference: "IEEE CISOSE (BigData Service)",
       description: "Concept drift poses a critical challenge to deploying reliable machine learning models in real-world production environments, particularly in time series forecasting and predictive maintenance systems. We present AutoDrift, a modular, forecast-aware framework to detect concept drift and trigger the automated retraining of models within modern MLOps pipelines. ",
-      paper : "https://ieeexplore.ieee.org/document/11129558",
+      publication : "https://ieeexplore.ieee.org/document/11129558",
       location: "Tucson, AZ", 
       date: "July 2025"
     },
@@ -78,7 +78,7 @@ const Publications = () => {
       title: "AI-Powered Intrusion Detection with SHAP Explainability and Feedback Loop: A Modular Pipeline for Cyber Threat Classification",
       conference: "IEEE International Carnahan Conference on Security Technology",
       description: "Intrusion Detection Systems (IDS) are fundamental to protecting digital infrastructure against increasingly sophisticated cyber threats. While conventional machine learning approaches for IDS often suffer from limitations including static decision-making pipelines, inherent model opacity, and difficulty in adapting to novel attack vectors, this work introduces a novel, modular, interpretable, and adaptive AI pipeline for robust threat classification.",
-      paper : "https://ieeexplore.ieee.org/document/11293951",
+      publication : "https://ieeexplore.ieee.org/document/11293951",
       location: "San Antonio, TX", 
       date: "Oct 2025"
     },
@@ -86,7 +86,7 @@ const Publications = () => {
       title: "Unified Predictive Maintenance with Generative Anomaly Injection and Reinforcement Learning Scheduling in Data-Driven Digital Twins",
       conference: "IEEE International Conference on Future Machine Learning and Data Science (FMLDS 2025)",
       description: "Presented at IEEE FMLDS 2025, this research introduces a Generative AI-Enhanced Digital Twin (GAI-DT) framework that integrates GAN-based rare fault simulation, SHAP-based explainability, and Reinforcement Learning-based maintenance scheduling. Validated on NASA C-MAPSS, AI4I 2020, and XJTU-SY datasets, the model achieved 12.6 % higher prediction accuracy and 19.4 % downtime reduction. The work demonstrates a scalable, explainable, and self-optimizing predictive-maintenance system for Industry 4.0 environments.",
-      paper : "https://drive.google.com/file/d/1TkJm23fAajC1bmYCegvTjgchJUMLLnre/view ",
+      publication : "https://drive.google.com/file/d/1TkJm23fAajC1bmYCegvTjgchJUMLLnre/view ",
       location: "Los Angeles, CA", 
       date: "Nov 4, 225" 
     }

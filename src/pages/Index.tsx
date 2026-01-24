@@ -2,13 +2,13 @@ import React, { useEffect } from "react";
 import Navigation from "@/components/Navigation";
 import Hero from "@/components/Hero";
 import About from "@/components/About";
-import Work from "@/components/Work";
+
 import Publications from "@/components/Publications";
 import Blog from "@/components/Blog";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 import Particles from "@/components/Particles";
-import TechStack from "@/components/TechStack";
+
 import AnimatedBackground from "@/components/AnimatedBackground";
 import LineAnimation from "@/components/LineAnimation";
 import HorizontalScroll from "@/components/HorizontalScroll";
@@ -68,15 +68,9 @@ const Index = () => {
               <About />
             </LineAnimation>
             
-            <LineAnimation className="mb-24">
-              <TechStack />
-            </LineAnimation>
+
             
-            <LineAnimation className="mb-24">
-              <HorizontalScroll>
-                <Work />
-              </HorizontalScroll>
-            </LineAnimation>
+
             
             <LineAnimation className="mb-24">
               <Publications />

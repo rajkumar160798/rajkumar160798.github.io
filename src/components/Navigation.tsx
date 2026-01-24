@@ -87,12 +87,7 @@ const Navigation = () => {
             >
               About
             </button>
-            <button 
-              onClick={() => scrollToSection("work")} 
-              className="text-foreground/70 hover:text-neon-purple transition-colors"
-            >
-              Work
-            </button>
+
             <button 
               onClick={() => scrollToSection("blog")}
               className="text-foreground/70 hover:text-neon-purple transition-colors"
@@ -150,12 +145,7 @@ const Navigation = () => {
             >
               About
             </button>
-            <button 
-              onClick={() => scrollToSection("work")}
-              className="text-foreground/70 hover:text-neon-purple transition-colors py-2"
-            >
-              Work
-            </button>
+
             <button 
               onClick={() => scrollToSection("blog")}
               className="text-foreground/70 hover:text-neon-purple transition-colors py-2"

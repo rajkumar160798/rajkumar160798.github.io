@@ -12,7 +12,7 @@ const Footer = () => {
           <div>
             <a href="#home" className="text-2xl font-bold text-neon-purple">Raj</a>
             <p className="text-foreground/60 mt-2">
-              Creative Engineer & Designer
+              Software Engineer & AI Researcher
             </p>
           </div>
           

@@ -183,9 +183,7 @@ const TechStack = () => {
     <section id="tech-stack" className="py-24 relative overflow-hidden bg-black/40">
       <div className="container mx-auto px-4">
         <div className="mb-12 text-center">
-          <h2 className="text-3xl md:text-4xl font-bold mb-4">
-            <span className="text-gradient">Tech Universe</span>
-          </h2>
+
           <p className="text-foreground/60 max-w-2xl mx-auto">
             Drag, throw, and explore the technologies I work with. 
             <span className="block mt-2 text-sm text-neon-purple/80">

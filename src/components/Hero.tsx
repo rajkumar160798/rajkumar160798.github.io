@@ -117,9 +117,9 @@ const Hero = () => {
               variant="default"
               size="lg"
               className="group bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 hover:opacity-90"
-              onClick={() => document.getElementById("work")?.scrollIntoView({ behavior: "smooth" })}
+              onClick={() => document.getElementById("publications")?.scrollIntoView({ behavior: "smooth" })}
             >
-              View My Work
+              View My Publications
               <motion.span
                 className="inline-block ml-2"
                 animate={{ x: [0, 4, 0] }}

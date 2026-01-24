@@ -93,7 +93,7 @@ const Publications = () => {
   ];
 
   return (
-    <section id="publications" className="py-24 relative overflow-hidden bg-black/20">
+    <section id="publications" className="py-24 relative overflow-hidden">
       <div className="container mx-auto px-4">
         <div className="mb-16">
           <h2 className="text-3xl md:text-4xl font-bold">

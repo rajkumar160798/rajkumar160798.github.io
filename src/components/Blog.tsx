@@ -102,7 +102,7 @@ const Blog = () => {
       <div className="container mx-auto px-4">
         <div className="mb-16">
           <h2 className="text-3xl md:text-4xl font-bold">
-            <span className="text-gradient">Blog</span>
+            <span className="text-gradient">Blogs</span>
           </h2>
           <div className="h-1 w-12 bg-neon-purple mt-4"></div>
           <p className="text-lg text-foreground/70 mt-6 max-w-2xl">

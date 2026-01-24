@@ -3,7 +3,9 @@ import { motion } from "framer-motion";
 import TypedText from "./TypedText";
 import Button from "./Button";
 import GlitchText from "./GlitchText";
+import { Github, Linkedin, Youtube } from "lucide-react";
 import { Sparkles } from "lucide-react";
+import { MediumIcon, GoogleScholarIcon, OrcidIcon } from "./SocialIcons";
 
 const Hero = () => {
   return (
@@ -58,8 +60,59 @@ const Hero = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 1 }}
-            className="flex flex-wrap justify-center gap-4"
+         className="flex flex-wrap justify-center gap-4"
           >
+            <div className="w-full flex justify-center gap-6 mb-8 mt-2">
+              <a 
+                href="https://medium.com/@myakalarajkumar1998" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="text-muted-foreground hover:text-foreground transition-colors transform hover:scale-110"
+              >
+                <MediumIcon className="w-8 h-8" />
+              </a>
+              <a 
+                href="https://scholar.google.com/citations?user=Kqka0U0AAAAJ" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="text-muted-foreground hover:text-foreground transition-colors transform hover:scale-110"
+              >
+                <GoogleScholarIcon className="w-8 h-8" />
+              </a>
+              <a 
+                href="https://www.linkedin.com/in/raj-kumar-myakala-927860264/" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="text-muted-foreground hover:text-foreground transition-colors transform hover:scale-110"
+              >
+                <Linkedin className="w-8 h-8" />
+              </a>
+              <a 
+                href="https://www.youtube.com/@FirstPrinciples_AI" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="text-muted-foreground hover:text-foreground transition-colors transform hover:scale-110"
+              >
+                <Youtube className="w-8 h-8" />
+              </a>
+              <a 
+                href="https://orcid.org/0009-0003-0798-708X" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="text-muted-foreground hover:text-foreground transition-colors transform hover:scale-110"
+              >
+                <OrcidIcon className="w-8 h-8" />
+              </a>
+              <a 
+                href="https://github.com/rajkumar160798" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="text-muted-foreground hover:text-foreground transition-colors transform hover:scale-110"
+              >
+                <Github className="w-8 h-8" />
+              </a>
+            </div>
+            
             <Button
               variant="default"
               size="lg"

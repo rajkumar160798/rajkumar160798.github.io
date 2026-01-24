@@ -88,7 +88,7 @@ const Publications = () => {
       description: "Presented at IEEE FMLDS 2025, this research introduces a Generative AI-Enhanced Digital Twin (GAI-DT) framework that integrates GAN-based rare fault simulation, SHAP-based explainability, and Reinforcement Learning-based maintenance scheduling. Validated on NASA C-MAPSS, AI4I 2020, and XJTU-SY datasets, the model achieved 12.6 % higher prediction accuracy and 19.4 % downtime reduction. The work demonstrates a scalable, explainable, and self-optimizing predictive-maintenance system for Industry 4.0 environments.",
       publication : "https://drive.google.com/file/d/1TkJm23fAajC1bmYCegvTjgchJUMLLnre/view ",
       location: "Los Angeles, CA", 
-      date: "Nov 4, 225" 
+      date: "Nov 225" 
     }
   ];
 

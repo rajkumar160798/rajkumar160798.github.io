@@ -69,7 +69,7 @@ const Hero = () => {
                 rel="noopener noreferrer" 
                 className="text-muted-foreground hover:text-foreground transition-colors transform hover:scale-110"
               >
-                <MediumIcon className="w-8 h-8" />
+                <MediumIcon className="w-10 h-10" />
               </a>
               <a 
                 href="https://scholar.google.com/citations?user=Kqka0U0AAAAJ" 
@@ -85,7 +85,7 @@ const Hero = () => {
                 rel="noopener noreferrer" 
                 className="text-muted-foreground hover:text-foreground transition-colors transform hover:scale-110"
               >
-                <Linkedin className="w-8 h-8" />
+                <Linkedin className="w-10 h-10" />
               </a>
               <a 
                 href="https://www.youtube.com/@FirstPrinciples_AI" 
@@ -93,7 +93,7 @@ const Hero = () => {
                 rel="noopener noreferrer" 
                 className="text-muted-foreground hover:text-foreground transition-colors transform hover:scale-110"
               >
-                <Youtube className="w-8 h-8" />
+                <Youtube className="w-10 h-10" />
               </a>
               <a 
                 href="https://orcid.org/0009-0003-0798-708X" 
@@ -101,7 +101,7 @@ const Hero = () => {
                 rel="noopener noreferrer" 
                 className="text-muted-foreground hover:text-foreground transition-colors transform hover:scale-110"
               >
-                <OrcidIcon className="w-8 h-8" />
+                <OrcidIcon className="w-10 h-10" />
               </a>
               <a 
                 href="https://github.com/rajkumar160798" 
@@ -109,7 +109,7 @@ const Hero = () => {
                 rel="noopener noreferrer" 
                 className="text-muted-foreground hover:text-foreground transition-colors transform hover:scale-110"
               >
-                <Github className="w-8 h-8" />
+                <Github className="w-10 h-10" />
               </a>
             </div>
             

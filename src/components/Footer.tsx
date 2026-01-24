@@ -12,7 +12,7 @@ const Footer = () => {
           <div>
             <a href="#home" className="text-2xl font-bold text-neon-purple">Raj</a>
             <p className="text-foreground/60 mt-2">
-              Creative Developer & Designer
+              Creative Engineer & Designer
             </p>
           </div>
           
@@ -30,6 +30,9 @@ const Footer = () => {
             </a>
             <a href="#work" className="text-foreground/70 hover:text-neon-purple transition-colors">
               Work
+            </a>
+            <a href="#publications" className="text-foreground/70 hover:text-neon-purple transition-colors">
+              Publications
             </a>
             <a href="#blog" className="text-foreground/70 hover:text-neon-purple transition-colors">
               Blog

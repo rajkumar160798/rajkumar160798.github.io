@@ -3,6 +3,7 @@ import Navigation from "@/components/Navigation";
 import Hero from "@/components/Hero";
 import About from "@/components/About";
 import Work from "@/components/Work";
+import Publications from "@/components/Publications";
 import Blog from "@/components/Blog";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
@@ -75,6 +76,10 @@ const Index = () => {
               <HorizontalScroll>
                 <Work />
               </HorizontalScroll>
+            </LineAnimation>
+            
+            <LineAnimation className="mb-24">
+              <Publications />
             </LineAnimation>
             
             <LineAnimation className="mb-24">

@@ -104,7 +104,7 @@ const Work = () => {
           </h2>
           <div className="h-1 w-12 bg-neon-purple mt-4"></div>
           <p className="text-lg text-foreground/70 mt-6 max-w-2xl">
-            A selection of my AI-powered projects and developer tools built to solve real-world challenges.
+            A selection of my AI-powered projects and Engineer tools built to solve real-world challenges.
           </p>
         </div>
 

@@ -21,7 +21,7 @@ const About = () => {
         <div className="grid lg:grid-cols-2 gap-12">
           <div>
             <p className="text-lg text-foreground/80 mb-6 leading-relaxed justify-center">
-              Hello! I'm Raj, a versatile full-stack developer and creative problem-solver with a strong experience in building scalable, user-centric digital products.
+              Hello! I'm Raj, a versatile Software Engineer and creative problem-solver with a strong experience in building scalable, user-centric digital products.
             </p>
             <p className="text-lg text-foreground/80 mb-6 leading-relaxed">
              I also have a knack for data engineering and AI/ML, which I leverage to create intelligent applications that drive business value.
@@ -57,14 +57,14 @@ const About = () => {
               <h3 className="text-xl font-bold mb-6 text-gradient">Experience</h3>
               <div className="space-y-6">
                 <div className="glass-card p-6">
-                  <h4 className="font-bold">Software Developer</h4>
+                  <h4 className="font-bold">Software Engineer</h4>
                   <p className="text-neon-purple">CVS HEALTH | GCP | AI | Angular + Spring Boot • 2023–Present</p>
                   <p className="text-foreground/70 mt-2">
                     Leading development of cloud-native, ML-integrated applications with real-time monitoring and interactive dashboards
                   </p>
                 </div>
                 <div className="glass-card p-6">
-                  <h4 className="font-bold">Full Stack Developer</h4>
+                  <h4 className="font-bold">Software Engineer</h4>
                   <p className="text-neon-purple">Barclays | React + Spring Boot • 2022–2023</p>
                   <p className="text-foreground/70 mt-2">
                     Built and deployed microservices, implemented secure authentication flows, and optimized application performance

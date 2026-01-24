@@ -100,6 +100,12 @@ const Navigation = () => {
               Blog
             </button>
             <button 
+              onClick={() => scrollToSection("publications")}
+              className="text-foreground/70 hover:text-neon-purple transition-colors"
+            >
+              Publications
+            </button>
+            <button 
               onClick={() => scrollToSection("contact")}
               className="text-foreground/70 hover:text-neon-purple transition-colors"
             >
@@ -182,7 +188,7 @@ const Navigation = () => {
               <Linkedin size={20} />
             </a>
             <a 
-              href="mailto:raj@example.com" 
+              href="mailto:myalakalarajkumar1998@gmail.com" 
               className="text-foreground/60 hover:text-neon-purple transition-colors"
             >
               <Mail size={20} />
